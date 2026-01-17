@@ -1,0 +1,206 @@
+/* Styles for the custom social login buttons and additional registration fields */
+iframe, embed {
+    max-width: 100%;
+    margin: 0px !important;
+}
+
+.wc-custom-login-social {
+    margin: 1em 0;
+    text-align: center;
+}
+.wc-custom-login-social-title {
+    font-weight: bold;
+    margin-bottom: 0.5em;
+}
+.wc-custom-social-btn {
+    margin: 0.3em;
+    display: inline-block;
+    max-width: 100%;
+    overflow: visible;
+}
+.wc-google-btn {
+    /* Google button will be rendered by Google script. */
+}
+.wc-apple-btn {
+    /* Apple button will be rendered by Apple script. */
+}
+
+/* ========================================================================
+   EMAIL OTP VERIFICATION STYLES (Shadcn-inspired design)
+   ======================================================================== */
+
+.wccl-otp-verification-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    min-height: 400px;
+}
+
+.wccl-otp-verification-box {
+    background: hsl(0, 0%, 100%);
+    border: 1px solid hsl(214.3, 31.8%, 91.4%);
+    border-radius: 0.5rem;
+    padding: 2rem;
+    max-width: 28rem;
+    width: 100%;
+    box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+    text-align: center;
+}
+
+.wccl-otp-verification-box h3 {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+    color: hsl(222.2, 84%, 4.9%);
+    font-size: 1.5rem;
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: -0.025em;
+}
+
+.wccl-otp-verification-box > p {
+    margin-bottom: 1.5rem;
+    color: hsl(215.4, 16.3%, 46.9%);
+    font-size: 0.875rem;
+    line-height: 1.5;
+}
+
+.wccl-otp-message {
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 0.5rem;
+    font-size: 0.875rem;
+    line-height: 1.5;
+    display: none;
+}
+
+.wccl-otp-message.wccl-success {
+    background-color: hsl(143, 85%, 96%);
+    color: hsl(140, 100%, 27%);
+    border: 1px solid hsl(141, 78%, 85%);
+}
+
+.wccl-otp-message.wccl-error {
+    background-color: hsl(0, 93%, 94%);
+    color: hsl(0, 90%, 30%);
+    border: 1px solid hsl(0, 93%, 90%);
+}
+
+.wccl-otp-form {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+    align-items: stretch;
+}
+
+#wccl-otp-input {
+    flex: 1;
+    padding: 0.625rem 0.75rem;
+    font-size: 1.5rem;
+    text-align: center;
+    letter-spacing: 0.5rem;
+    border: 1px solid hsl(214.3, 31.8%, 91.4%);
+    border-radius: 0.375rem;
+    font-weight: 600;
+    transition: all 0.15s ease;
+    background-color: hsl(0, 0%, 100%);
+    color: hsl(222.2, 84%, 4.9%);
+}
+
+#wccl-otp-input:focus {
+    outline: none;
+    border-color: hsl(222.2, 84%, 4.9%);
+    box-shadow: 0 0 0 3px hsl(215 20.2% 65.1% / 0.1);
+}
+
+#wccl-otp-input::placeholder {
+    color: hsl(215.4, 16.3%, 46.9%);
+    opacity: 0.5;
+}
+
+#wccl-verify-otp-btn {
+    padding: 0.625rem 1.5rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    background-color: hsl(222.2, 47.4%, 11.2%);
+    color: hsl(210, 40%, 98%);
+    border: none;
+    border-radius: 0.375rem;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    white-space: nowrap;
+    line-height: 1.25rem;
+}
+
+#wccl-verify-otp-btn:hover:not(:disabled) {
+    background-color: hsl(222.2, 47.4%, 11.2%);
+    opacity: 0.9;
+}
+
+#wccl-verify-otp-btn:disabled {
+    background-color: hsl(215.4, 16.3%, 46.9%);
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.wccl-otp-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+#wccl-resend-otp-btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    background-color: transparent;
+    color: hsl(222.2, 47.4%, 11.2%);
+    border: 1px solid hsl(214.3, 31.8%, 91.4%);
+    border-radius: 0.375rem;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    line-height: 1.25rem;
+}
+
+#wccl-resend-otp-btn:hover:not(:disabled) {
+    background-color: hsl(210, 40%, 96.1%);
+    border-color: hsl(214.3, 31.8%, 85%);
+}
+
+#wccl-resend-otp-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+#wccl-otp-timer {
+    font-size: 0.75rem;
+    color: hsl(215.4, 16.3%, 46.9%);
+    margin-top: 0.25rem;
+}
+
+.wccl-error {
+    color: hsl(0, 84.2%, 60.2%);
+    font-size: 0.875rem;
+}
+
+/* Responsive styles */
+@media (max-width: 480px) {
+    .wccl-otp-verification-box {
+        padding: 1.5rem;
+    }
+
+    .wccl-otp-form {
+        flex-direction: column;
+    }
+
+    #wccl-otp-input {
+        width: 100%;
+        font-size: 1.25rem;
+    }
+
+    #wccl-verify-otp-btn {
+        width: 100%;
+        padding: 0.75rem 1.5rem;
+    }
+}
